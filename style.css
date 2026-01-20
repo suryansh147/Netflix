@@ -1,0 +1,280 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: black;
+}
+
+.main {
+    background-image: url("Assets/images/bg.jpg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: max(1200px, 100vw);
+    height: 70vh;
+    position: relative;
+
+}
+
+.main .box {
+    height: 70vh;
+    width: 100%;
+    background-color: black;
+    position: absolute;
+    top: 0;
+    opacity: 0.5;
+}
+
+nav {
+    max-width: 80vw;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+}
+
+nav img {
+    color: red;
+    width: 110px;
+    position: relative;
+    z-index: 10;
+}
+
+nav button {
+    position: relative;
+    z-index: 10;
+}
+
+.main nav div .btn {
+    border: 1px solid rgba(250, 250, 250, 0.5);
+    padding: 3px 7px 4px 7px;
+    color: white;
+    background: rgba(25, 25, 25, 0.5);
+    border-radius: 4px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+/* .main nav div .signbtn{
+    border: 1px solid rgba(250, 250, 250, 0.5);
+    padding: 3px 8px;
+    color: white;
+    background-color: red;
+    border-radius: 4px;
+} */
+
+.main nav div .signbtn {
+    background-color: red;
+}
+
+.hero {
+    height: calc(100% - 62px);
+    color: white;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    gap: 22px;
+    padding: 0 30px;
+}
+
+.hero> :first-child {
+    font-weight: 900;
+    font-size: 35px;
+    text-align: center;
+}
+
+.hero> :nth-child(2) {
+    font-weight: 400;
+    font-size: 25px;
+    text-align: center;
+}
+
+.hero> :nth-child(3) {
+    font-weight: 400;
+    font-size: 20px;
+    text-align: center;
+}
+
+.separation {
+    height: 6px;
+    background-color: grey;
+}
+
+.bgbtns {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.hero div>input {
+    font-size: 12px;
+    padding: 9px 8px 9px 5px;
+    border-radius: 5px;
+    background: rgba(25, 25, 25, 0.5);
+    border: 1px solid rgba(250, 248, 248, 0.3);
+    color: white;
+
+}
+
+.startbtn {
+    background-color: red;
+    color: white;
+    font-size: 20px;
+    padding: 5px 15px;
+    border-radius: 5px;
+
+}
+
+.first {
+    display: flex;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    justify-content: center;
+    align-items: center;
+    max-width: 70vw;
+    margin: auto;
+}
+
+.secImg {
+    position: relative;
+}
+
+.secImg img {
+    width: 616px;
+    position: relative;
+    z-index: 10;
+}
+
+.secImg video {
+    position: absolute;
+    right: 54px;
+    top: 87px;
+}
+
+.first div :nth-child(1) {
+    font-size: 35px;
+    font-weight: 700;
+}
+
+.faq h2 {
+    text-align: center;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 35px;
+}
+
+.faq {
+    background: black;
+    color: white;
+    padding: 34px;
+}
+
+.faqbox {
+    display: flex;
+    width: 50vw;
+    margin: 20px auto;
+    background-color: #2d2d2d;
+    color: white;
+    padding: 17px;
+    font-size: 20px;
+    justify-content: space-between;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    cursor: pointer;
+}
+
+.faqbox:hover {
+    background-color: #414141;
+    transition: all 1s ease-out;
+}
+
+footer {
+    max-width: 60vw;
+    color: white;
+    margin: auto;
+}
+
+footer .question {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 10px;
+    margin: 2px 5px;
+    justify-content: center;
+    padding: 20px 5px 10px 0px;
+}
+
+.footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    justify-content: center;
+}
+
+@media screen and (max-width: 1000px) {
+    .footer {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.footerItems {
+    display: flex;
+    flex-direction: column;
+    color: white;
+    /* font-size: 10px; */
+}
+
+.footerItems a {
+    padding: 7px;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 10px;
+}
+
+
+@media screen and (max-width: 1000px) {
+    .first {
+        flex-wrap: wrap;
+        padding: 10px 0px 20px 0px;
+    }
+
+    .secImg img {
+        width: 350px;
+    }
+
+    .secImg video {
+        width: 290px;
+    }
+
+    .hero> :first-child {
+        font-size: 24px;
+
+    }
+
+    .hero> :nth-child(2) {
+        font-size: 25px;
+    }
+
+    .hero> :nth-child(3) {
+        font-size: 20px;
+    }
+
+    .bgbtns {
+    display: flex;
+    flex-direction: column;
+    )
+
+    .faq h2 {
+        font-size: 30px;
+    }
+
+    footer{
+        max-width: 90vw;
+        align-items: center;
+    }
+
+}
